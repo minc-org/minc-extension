@@ -213,8 +213,8 @@ importers:
         specifier: ^1.65.1
         version: 1.65.1
       '@podman-desktop/api':
-        specifier: ^1.30.7
-        version: 1.30.7
+        specifier: ^1.31.0
+        version: 1.31.0
       '@podman-desktop/eslint-config':
         specifier: ^0.1.0
         version: 0.1.0(eslint@10.15.0(jiti@2.6.1)(supports-color@10.2.2))
@@ -850,9 +850,6 @@ packages:
     resolution: {integrity: sha512-y+NCIRm2LvY4slUVWvGh1nujJ8RF/hEisIsq2mtUPgdQC4L701bq5hZGMhrpeXjACvwvO9tj5dJqhvM6TP9lbw==}
     engines: {node: '>=20'}
     hasBin: true
-
-  '@podman-desktop/api@1.30.7':
-    resolution: {integrity: sha512-QoHZ+dTKc8xQwc/45GJs/FUzuXApby0KJGpihqt+br7GDHAqpwJp1sTjZrhUZ8v1pkWBrDdutKASEbRZLvUMqQ==}
 
   '@podman-desktop/api@1.31.0':
     resolution: {integrity: sha512-4aUPr1PLqoGIwC3L545mtntzFPWLz+19Ls12/jYzY/es9XAccuwPPvXBTUosW0JPhBwHxboSyLOpQ1vJxYrZ5w==}
@@ -3390,8 +3387,6 @@ snapshots:
   '@playwright/test@1.65.1':
     dependencies:
       playwright: 1.65.1
-
-  '@podman-desktop/api@1.30.7': {}
 
   '@podman-desktop/api@1.31.0': {}
 
