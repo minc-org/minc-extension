@@ -73,7 +73,7 @@
     "@podman-desktop/eslint-config": "^0.1.2",
     "@podman-desktop/podman-extension-api": "^1.31.0",
     "@podman-desktop/tests-playwright": "1.31.0",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
     "@vitest/coverage-v8": "^5.1.2",
