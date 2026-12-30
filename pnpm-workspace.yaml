@@ -4,7 +4,7 @@ allowBuilds:
   unrs-resolver: true
 minimumReleaseAgeExclude:
   - '@podman-desktop/tests-playwright@1.31.0-next.202611050910-d4de84c'
-  - minimatch@11.0.12
+  - minimatch@11.0.30
 overrides:
   minimatch@<3.1.4: ^3.1.4
   minimatch@>=9.0.0 <9.0.7: ^9.0.7
@@ -22,7 +22,7 @@ overrides:
   shell-quote@^1: ^1.12.0
   fast-uri@^3: ^3.1.9
   '@humanfs/node@<0.16.8': ^0.16.8
-  minimatch@^11: ^11.0.12
+  minimatch@^11: ^11.0.25
   semver@^6: ^6.3.2
   semver@^7: ^7.8.6
   parse5@^8: ^8.1.1
